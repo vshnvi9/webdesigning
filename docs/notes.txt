@@ -1,0 +1,18 @@
+Day 1: Basic Structure
+Day 2:Heading & Formating
+Day 3:Links and Images
+Day 4:HTML Lists
+Day 5:HTML Tables
+Day 6:HTML Forms
+Day 7:Complete Website Project
+Day 8:Introduction to CSS
+Day 9:CSS Classes and IDs
+Day 10:CSS Box Model
+Day 11:CSS Colors & Fonts
+Day 12: CSS Layout with flexbox 
+Day 13: Create a navigation menu
+Day 14:Responsive design Basics
+Day 15:Multiple Page Website
+Day 16:Hero section+Recipe Cards
+Day 17:Image Gallery(Grid Layout)
+Day 18:navbar
